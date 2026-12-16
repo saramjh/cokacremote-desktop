@@ -7,7 +7,7 @@ param(
 $ErrorActionPreference='Stop'
 Set-StrictMode -Version Latest
 $repo=Join-Path $env:USERPROFILE 'MCPWorkspace\cokacremote'
-$source='https://github.com/kstost/cokacremote.git'
+$source='https://github.com/saramjh/cokacremote'
 $managerSource=Split-Path $PSScriptRoot -Parent
 $bundledSupervisor=Join-Path $managerSource 'platform\windows\supervisor'
 $packages=@{node='OpenJS.NodeJS.LTS';cloudflared='Cloudflare.cloudflared';git='Git.Git'}

@@ -40,7 +40,7 @@ export default {
   "status.oauth": "OAuth の承認と保護",
   "status.oauthDesc": "発行者の一致 · 匿名アクセスの拒否",
   "status.credentials": "接続情報",
-  "status.credentialsCaption": "ChatGPT への登録に使用",
+  "status.credentialsCaption": "ChatGPT / Gemini への登録に使用",
   "status.publicAddress": "公開MCPアドレス",
   "status.noUrl": "有効な公開アドレスがありません",
   "status.addressChecking": "接続を確認中",

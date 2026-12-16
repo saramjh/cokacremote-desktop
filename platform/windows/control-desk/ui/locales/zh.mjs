@@ -40,7 +40,7 @@ export default {
   "status.oauth": "OAuth 授权和防护",
   "status.oauthDesc": "签发者一致性 · 拒绝匿名请求",
   "status.credentials": "连接信息",
-  "status.credentialsCaption": "用于在 ChatGPT 中注册",
+  "status.credentialsCaption": "用于在 ChatGPT / Gemini 中注册",
   "status.publicAddress": "公共 MCP 地址",
   "status.noUrl": "没有可用的公共地址",
   "status.addressChecking": "正在检查连接",

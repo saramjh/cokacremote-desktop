@@ -138,8 +138,8 @@ jobs:
             suffix="-UNNOTARIZED"
           fi
           mkdir -p release-out
-          ZIP="cokacremote-manager-macos-arm64-v0.4.0-rc.1${suffix}.zip"
-          DISK="cokacremote-manager-macos-arm64-v0.4.0-rc.1${suffix}.dmg"
+          ZIP="cokacremote-manager-macos-arm64-v0.5.0-rc.3${suffix}.zip"
+          DISK="cokacremote-manager-macos-arm64-v0.5.0-rc.3${suffix}.dmg"
           ditto -c -k --sequesterRsrc --keepParent "$APP" "release-out/$ZIP"
           cp "$DMG" "release-out/$DISK"
           (cd release-out && shasum -a 256 "$ZIP" "$DISK" > SHA256SUMS.txt)
@@ -148,7 +148,7 @@ jobs:
           echo "Notarization: $SIGN_MODE" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
-          name: cokacremote-tauri-macos-arm64-v0.4.0-rc.1
+          name: cokacremote-tauri-macos-arm64-v0.5.0-rc.3
           path: release-out/*
           retention-days: 14
           if-no-files-found: error
@@ -159,7 +159,7 @@ jobs:
           SIGN_MODE: ${{ steps.mode.outputs.mode }}
         run: |
           set -euo pipefail
-          TAG="v0.4.0-rc.1"
+          TAG="v0.5.0-rc.3"
           if gh release view "$TAG" >/dev/null 2>&1; then
             echo "::error::The release tag already exists. Refusing to overwrite a previously published binary."
             exit 1
@@ -170,4 +170,4 @@ jobs:
             SIGN_NOTE="UNNOTARIZED developer preview. Ad-hoc signature only. macOS Gatekeeper may block this Internet-downloaded app. Do not disable Gatekeeper globally. A paid Apple Developer membership, Developer ID certificate and App Store Connect notary credentials are required for public trusted distribution."
           fi
           printf 'Tauri Apple Silicon desktop pre-release.\n\n%s\n\nThe upstream MCP server, Node.js and cloudflared are not bundled. The manager detects missing dependencies and asks permission before installing. Review installed tools and OAuth permissions before enabling ChatGPT MCP.\n\nSee docs/MACOS_SECURITY.md and docs/CHATGPT_SETUP.md.\n' "$SIGN_NOTE" > "$RUNNER_TEMP/notes.txt"
-          gh release create "$TAG" release-out/* --target "$GITHUB_SHA" --title "v0.4.0-rc.1 · Tauri macOS arm64" --prerelease --notes-file "$RUNNER_TEMP/notes.txt"
+          gh release create "$TAG" release-out/* --target "$GITHUB_SHA" --title "v0.5.0-rc.3 · Tauri macOS arm64" --prerelease --notes-file "$RUNNER_TEMP/notes.txt"

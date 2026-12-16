@@ -28,7 +28,7 @@ export default {
   "status.oauth": "OAuth 승인 및 보호",
   "status.oauthDesc": "발급자 일치 · 익명 요청 차단",
   "status.credentials": "현재 접속 정보",
-  "status.credentialsCaption": "ChatGPT 등록 시 사용",
+  "status.credentialsCaption": "ChatGPT / Gemini 등록 시 사용",
   "status.publicAddress": "공개 MCP 주소",
   "status.noUrl": "활성화된 공개 주소가 없습니다",
   "status.addressChecking": "연결 상태 확인 중",

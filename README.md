@@ -21,7 +21,7 @@ The showcase is an animated explainer: its simulated statuses are **not measurem
 
 **Based on [kstost/cokacremote](https://github.com/kstost/cokacremote)** (upstream MCP server). This repository is an **independent desktop management and deployment extension**, not an official upstream release or an automatically synchronized GitHub fork.
 
-- **Upstream:** MCP tools, Streamable HTTP, OAuth 2.1 and core server operation.
+- **Upstream & Gemini OAuth fork:** MCP tools, Streamable HTTP, OAuth 2.1 (`client_secret_basic`, omitted `resource`, empty `scope`, and CORS compatibility for both ChatGPT and Gemini custom MCP connectors).
 - **This project:** Windows/macOS GUI, service supervision, Cloudflare Quick Tunnel management, health/recovery policies and installation packages.
 - **Maintenance:** Review upstream changes and verify compatibility before adopting them; do not assume this project tracks upstream automatically.
 - **Attribution:** Both original and extension copyright notices are retained in [LICENSE](LICENSE). Additional integration guidance is in [UPSTREAM.md](UPSTREAM.md).

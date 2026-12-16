@@ -69,7 +69,7 @@ try{
  if(-not(InstalledCore)){
   if(Test-Path -LiteralPath $core){throw ('Existing incomplete core is preserved for manual review: '+$core)}
   $message=('MCP core is not installed.'+[Environment]::NewLine+
-      'Source: https://github.com/kstost/cokacremote.git'+[Environment]::NewLine+
+      'Source: https://github.com/saramjh/cokacremote'+[Environment]::NewLine+
       'Destination: '+$core+[Environment]::NewLine+
       'Approve cloning the source, installing locked npm packages, building,'+
       ' and copying the bundled supervisor scripts?')

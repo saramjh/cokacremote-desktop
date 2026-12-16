@@ -6,7 +6,7 @@ This is the **Windows Control Desk shown by the local Windows manager-v2 UI**, n
 
 - Desktop source and PowerShell service adapters: tracked under `platform/windows/control-desk/`.
 - Electron `44.9.1` and Electron Builder `26.18.0`: pinned through `platform/windows/control-desk/package-lock.json`.
-- MCP backend: `kstost/cokacremote` revision `d7ceca39a0308d4a91238d35e5599ece30e69a19` (never floating `main`). The strict, reviewed Windows PowerShell command patch is in `patch-upstream-win32.mjs`.
+- MCP backend: `saramjh/cokacremote` revision `d3faeec0fb6d92006cf3461f926e50682d2fa67b` (fork of `kstost/cokacremote` with Google/Gemini OAuth 2.1 `client_secret_basic`, omitted `resource`, empty `scope`, and CORS compatibility; never floating `main`). Windows PowerShell compatibility is verified by `patch-upstream-win32.mjs`.
 - Bundled Node.js `v24.22.1` and cloudflared `2026.10.1` (Windows x64). Cloudflared official binary SHA-256: `4D2490E74082C5D48DBFEDAF92576FA5BD1702379AB88EB7FAA0CFBE8DC891B6`.
 - The build downloads third-party licenses and stages only the server's production dependencies; no developer profile, OAuth state or credentials are bundled.
 

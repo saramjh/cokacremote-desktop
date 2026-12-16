@@ -40,7 +40,7 @@ export default {
   "status.oauth": "Aprobación y protección OAuth",
   "status.oauthDesc": "Emisor coherente · bloqueo de solicitudes anónimas",
   "status.credentials": "Datos de conexión",
-  "status.credentialsCaption": "Para registrar en ChatGPT",
+  "status.credentialsCaption": "Para registrar en ChatGPT / Gemini",
   "status.publicAddress": "Dirección MCP pública",
   "status.noUrl": "No hay una dirección pública activa",
   "status.addressChecking": "Comprobando la conexión",

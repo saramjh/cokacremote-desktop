@@ -28,7 +28,7 @@ export default {
   "status.oauth": "OAuth approval & protection",
   "status.oauthDesc": "Issuer consistency · block anonymous requests",
   "status.credentials": "Connection details",
-  "status.credentialsCaption": "For registration in ChatGPT",
+  "status.credentialsCaption": "For registration in ChatGPT / Gemini",
   "status.publicAddress": "Public MCP address",
   "status.noUrl": "No active public address",
   "status.addressChecking": "Checking connection",

@@ -5,7 +5,7 @@ ACTION="${1:---probe}"
 COMPONENT="${2:-}"
 APPROVAL="${3:-}"
 REPO="$HOME/MCPWorkspace/cokacremote"
-UPSTREAM="https://github.com/kstost/cokacremote.git"
+UPSTREAM="https://github.com/saramjh/cokacremote"
 
 have(){
   case "$1" in
